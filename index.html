@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jumble Words</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1>Jumble Words</h1>
+      <div class="stats">
+        <div class="stat"><span id="score">0</span> pts</div><br>
+        <div class="stat time"><span id="time">60</span>s</div>
+        <div class="lives" id="lives" aria-label="lives"></div>
+      </div>
+    </header>
+
+    <main>
+      <p class="instruction">Unscramble the word below. Do your best Alia!</p>
+
+      <div class="card">
+        <div class="scramble" id="scramble">———</div>
+        <div class="hint">
+          <button class="hint-btn" id="hintBtn" type="button">Show Hint</button>
+          <span id="hintText" class="hint-text" hidden></span>
+        </div>
+
+        <form id="answerForm" autocomplete="off">
+          <input id="answer" class="answer" type="text" placeholder="Type your answer…" autofocus />
+          <div class="buttons">
+            <button class="btn primary" type="submit">Check</button>
+            <button class="btn ghost" id="reshuffleBtn" type="button" title="Reshuffle letters">Reshuffle</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="progress">
+        <div class="bar" id="bar"></div>
+      </div>
+    </main>
+
+    <footer>
+      <small>Pro tip: take note on the first letter of each answer later 😗.</small>
+    </footer>
+  </div>
+
+  <!-- Result modal -->
+  <dialog id="resultModal">
+    <div class="modal">
+      <h2 id="resultTitle">Nice!</h2>
+      <p id="resultMsg"></p>
+      <div class="modal-actions">
+        <button class="btn primary" id="nextBtn" type="button">Next</button>
+        <button class="btn ghost" id="playAgainBtn" type="button">Play Again</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
